@@ -3,6 +3,386 @@
 
 window.RECIPES = [
   {
+    "slug": "butter-chicken",
+    "kicker": "Curry",
+    "title": "Butter chicken (Murgh Makhani)",
+    "description": "Dubbel gemarineerde, donker gegrilde kip in een fluweelzachte tomaten-cashewsaus met boter en room. Restaurantwaardig, ook zonder kasuri methi.",
+    "time": "75–90 min + marineren",
+    "prep": 90,
+    "servings": 2,
+    "level": "Gemiddeld",
+    "sfeer": [
+      "comfort",
+      "spicy",
+      "feest"
+    ],
+    "dieet": [
+      "glutenvrij"
+    ],
+    "ingredientsFilter": [
+      "kip",
+      "yoghurt",
+      "tomaat",
+      "cashew",
+      "boter",
+      "room",
+      "gember",
+      "look",
+      "citroen",
+      "garam masala",
+      "komijn",
+      "koriander",
+      "kurkuma",
+      "paprika",
+      "kardemom",
+      "laurier",
+      "kaneel",
+      "kruidnagel"
+    ],
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20480%22%3E%3Crect%20width%3D%22640%22%20height%3D%22480%22%20fill%3D%22%23f3e5df%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23c78378%22%20stroke-width%3D%222%22%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22210%22%20rx%3D%22151%22%20ry%3D%2289%22%2F%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22210%22%20rx%3D%22129%22%20ry%3D%2268%22%2F%3E%3Cpath%20d%3D%22M170%20212Q181%20322%20320%20322Q459%20322%20470%20212M210%20197Q250%20157%20290%20199T371%20198T431%20205%22%2F%3E%3Cpath%20d%3D%22M284%20226l19%20-17%2022%2017-20%2021zM351%20186l22%20-13%2021%2021-18%2017z%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22320%22%20y%3D%22395%22%20text-anchor%3D%22middle%22%20fill%3D%22%239b625a%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%3EButter%20chicken%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "ingredients": [
+      {
+        "qty": 400,
+        "unit": "g",
+        "label": "ontbeende kippendijen"
+      },
+      {
+        "qty": 0.5,
+        "unit": "el",
+        "label": "citroensap (eerste marinade)"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "zout"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "zoet paprikapoeder"
+      },
+      {
+        "qty": 1,
+        "unit": "snuif",
+        "label": "cayennepeper"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "qty": 75,
+        "unit": "g",
+        "label": "volle Griekse yoghurt (tweede marinade)"
+      },
+      {
+        "qty": 0.5,
+        "unit": "el",
+        "label": "geraspte gember"
+      },
+      {
+        "qty": 0.5,
+        "unit": "el",
+        "label": "geraspte look"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "garam masala"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "komijnpoeder"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "korianderpoeder"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tl",
+        "label": "kurkuma"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "zoet paprikapoeder"
+      },
+      {
+        "qty": 1,
+        "unit": "snuif",
+        "label": "cayennepeper"
+      },
+      {
+        "qty": 0.5,
+        "unit": "el",
+        "label": "neutrale olie"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "label": "gepelde tomaten (saus)"
+      },
+      {
+        "qty": 20,
+        "unit": "g",
+        "label": "ongezouten cashewnoten"
+      },
+      {
+        "qty": 20,
+        "unit": "g",
+        "label": "ongezouten boter"
+      },
+      {
+        "qty": 3,
+        "unit": "st",
+        "label": "teentjes look, geraspt"
+      },
+      {
+        "qty": 10,
+        "unit": "g",
+        "label": "verse gember, geraspt"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "groene kardemompeulen, licht gekneusd"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "kruidnagels"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "komijnzaad"
+      },
+      {
+        "qty": 1,
+        "unit": "st",
+        "label": "laurierblad"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "zoet paprikapoeder"
+      },
+      {
+        "qty": 1,
+        "unit": "snuif",
+        "label": "cayennepeper"
+      },
+      {
+        "qty": 1,
+        "unit": "snuif",
+        "label": "kaneelpoeder"
+      },
+      {
+        "qty": 50,
+        "unit": "ml",
+        "label": "water"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "zout"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "qty": 30,
+        "unit": "g",
+        "label": "ongezouten boter (afwerking)"
+      },
+      {
+        "qty": 75,
+        "unit": "ml",
+        "label": "volle room"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "garam masala"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "suiker (indien nodig, tot 1 tl)"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "zout naar smaak"
+      }
+    ],
+    "steps": [
+      "Dep de kip droog, snij in stukken van ongeveer 4 cm en meng met citroensap, zout, paprikapoeder en cayennepeper. Laat 20 min afgedekt marineren in de frigo. Giet eventueel overtollig vocht voorzichtig af, zonder de kip te spoelen.",
+      "Verwarm de neutrale olie zachtjes, haal van het vuur en roer het paprikapoeder, komijnpoeder, korianderpoeder, kurkuma en cayennepeper voor de tweede marinade er 10–15 sec door. Laat afkoelen. Meng met de yoghurt, garam masala, gember en look.",
+      "Masseer de tweede marinade in de kip en laat afgedekt in de frigo marineren: liefst 4 uur of een nacht, minstens 1 uur als het sneller moet.",
+      "Smelt voor de saus 20 g boter op middellaag vuur. Bak kardemom, kruidnagels, komijnzaad en laurier 30–45 sec tot ze geuren. Voeg de gember en look toe en bak 1 min zonder te bruinen.",
+      "Zet het vuur lager en roer paprikapoeder, cayennepeper en kaneel er 10 sec door. Voeg onmiddellijk tomaten, cashewnoten, water en zout toe. Plet de tomaten grof.",
+      "Laat 35–40 min zachtjes pruttelen met het deksel schuin op de pot. Roer regelmatig en voeg zo nodig een scheut water toe. De tomaten moeten uiteenvallen, de cashews zacht zijn en de rauwe tomatensmaak verdwenen zijn.",
+      "Verwijder laurier, kardemom en kruidnagels. Mix 2–3 min tot helemaal glad en duw de saus door een fijne zeef.",
+      "Zet de saus op laag vuur en roer de resterende 30 g boter, room en garam masala erdoor. Laat 3–5 min zachtjes verwarmen zonder hard te koken. Proef en breng op smaak met zout en indien nodig suiker.",
+      "Verwarm de oven op de hoogste grillstand (ongeveer 250 °C). Verdeel de gemarineerde kip over een licht ingevet rooster met een bakplaat eronder. Laat ruimte tussen de stukken. Gril 12–18 min, draai halverwege en controleer of de kip minstens 74 °C bereikt. Zoek donker geblakerde randjes, niet verbrande kip.",
+      "Voeg de gegrilde kip en eventueel volledig doorgegaarde braadsappen toe aan de saus. Laat nog 5 min zachtjes sudderen. Serveer met basmatirijst of jeera rice en verse garlic naan."
+    ],
+    "notes": "De dubbele marinade, de donkere grillrandjes en het zeven van de saus maken het verschil. Deze versie gebruikt paprikapoeder en cayenne in plaats van Kashmiri chili; laurier en een snuif kaneel in de saus, zonder kasuri methi. Geen kokosmelk. De tomatensmaak moet volledig ontwikkeld zijn vóór de room erbij gaat."
+  },
+  {
+    "slug": "punjabi-samosas",
+    "kicker": "Snack",
+    "title": "Punjabi samosa’s",
+    "description": "Zes goudbruine, brosse samosa’s met een grove, kruidige vulling van aardappel, erwtjes en geroosterde specerijen.",
+    "time": "90–120 min",
+    "prep": 120,
+    "servings": 2,
+    "level": "Gemiddeld",
+    "sfeer": [
+      "spicy",
+      "feest",
+      "comfort"
+    ],
+    "dieet": [
+      "vegetarisch"
+    ],
+    "ingredientsFilter": [
+      "bloem",
+      "ghee",
+      "aardappel",
+      "erwtjes",
+      "gember",
+      "chili",
+      "komijn",
+      "koriander",
+      "venkel",
+      "garam masala",
+      "kurkuma",
+      "citroen"
+    ],
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20480%22%3E%3Crect%20width%3D%22640%22%20height%3D%22480%22%20fill%3D%22%23f3e5df%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23c78378%22%20stroke-width%3D%222%22%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22269%22%20rx%3D%22168%22%20ry%3D%2258%22%2F%3E%3Cpath%20d%3D%22M180%20268l67-137%2079%20137zM305%20268l65-119%2087%20119zM247%20131l12%20107%2067%2030M370%20149l18%2089%2069%2030%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22320%22%20y%3D%22395%22%20text-anchor%3D%22middle%22%20fill%3D%22%239b625a%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%3EPunjabi%20samosa%E2%80%99s%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "ingredients": [
+      {
+        "qty": 125,
+        "unit": "g",
+        "label": "tarwebloem (deeg)"
+      },
+      {
+        "qty": 30,
+        "unit": "g",
+        "label": "ghee"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tl",
+        "label": "zout"
+      },
+      {
+        "qty": 40,
+        "unit": "ml",
+        "label": "koud water (38–45 ml, naar behoefte)"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "qty": 250,
+        "unit": "g",
+        "label": "kruimige aardappelen, geschild"
+      },
+      {
+        "qty": 50,
+        "unit": "g",
+        "label": "diepvrieserwtjes"
+      },
+      {
+        "qty": 8,
+        "unit": "g",
+        "label": "verse gember, geraspt"
+      },
+      {
+        "qty": 0.5,
+        "unit": "st",
+        "label": "groene chilipeper, fijngesneden"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "komijnzaad"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "korianderzaad, grof geplet"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tl",
+        "label": "venkelzaad"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "garam masala"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tl",
+        "label": "kurkuma"
+      },
+      {
+        "qty": 1,
+        "unit": "snuif",
+        "label": "cayennepeper"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "citroensap"
+      },
+      {
+        "qty": 2,
+        "unit": "el",
+        "label": "verse koriander, fijngehakt"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "ghee"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "zout naar smaak"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "neutrale frituurolie"
+      }
+    ],
+    "steps": [
+      "Meng de bloem en het zout. Wrijf de 30 g ghee 3–4 min met de vingertoppen door de bloem tot het mengsel op vochtig zand lijkt. Knijp een handvol samen: het moet een brokje blijven.",
+      "Voeg eerst 30 ml koud water toe, daarna telkens een theelepel tot het deeg samenhangt. Kneed maximaal 1–2 min: het moet stevig en niet kleverig zijn. Dek af en laat 40 min rusten op kamertemperatuur; 1–2 uur kan ook.",
+      "Kook de geschilde aardappelen in gezouten water tot ze gaar zijn (ongeveer 15 min). Giet af en laat goed uitdampen.",
+      "Verhit 1 el ghee op middelhoog vuur. Rooster komijnzaad, geplet korianderzaad en venkelzaad 30–45 sec. Voeg gember en groene chili toe en bak 30 sec.",
+      "Bak de erwtjes 2–3 min mee. Zet het vuur lager, voeg garam masala, kurkuma en cayenne toe en roer 15 sec.",
+      "Voeg de aardappelen toe, breek ze grof met een houten lepel en bak 3–4 min mee. Zet het vuur uit en meng citroensap, verse koriander en zout erdoor. Proef: de vulling mag uitgesproken kruidig, friszuur en licht pikant zijn. Spreid uit op een bord en laat volledig afkoelen.",
+      "Verdeel het deeg in 3 gelijke bolletjes. Rol elk bolletje uit tot een ovaal van ongeveer 18 × 14 cm en 1,5–2 mm dik. Snij dwars doormidden zodat je 6 deeglapjes krijgt.",
+      "Bevochtig de rechte rand van elk deeglapje met water, vouw tot een kegeltje en druk de naad dicht. Vul met ongeveer 2 el aardappelmengsel. Laat 1 cm vrij, bevochtig de bovenrand en druk zorgvuldig dicht. Bewaar afgedekt tot het frituren.",
+      "Verhit neutrale olie tot 150 °C. Frituur maximaal 3 samosa’s tegelijk gedurende 10–12 min. Verhoog naar 165 °C en frituur nog 3–5 min tot goudbruin en krokant. Laat uitlekken op een rooster.",
+      "Serveer warm, eventueel met munt-korianderchutney en tamarinde-dadelchutney."
+    ],
+    "notes": "Voor 2 personen als voorgerecht (6 stuks). Niet te lang kneden, de vulling droog en grof houden en langzaam frituren op 150 °C: zo krijg je de brosse korst. Citroen vervangt het amchur; ajwain is weggelaten."
+  },
+
+  {
     slug: "komkommer-edamame",
     kicker: "Salade",
     title: "Komkommer–edamame salade",
