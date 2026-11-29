@@ -11,8 +11,8 @@ function findRecipeBySlug(slug) {
 }
 
 function formatNumberNL(n) {
-  // Rond af op 1 decimaal, maar toon geen .0
-  const rounded = Math.round(n * 10) / 10;
+  // Rond af op maximaal 2 decimalen, zodat ¼ tl correct blijft
+  const rounded = Math.round(n * 100) / 100;
   if (Number.isInteger(rounded)) return String(rounded);
   return String(rounded).replace(".", ",");
 }
@@ -72,7 +72,30 @@ function renderRecipe(recipe) {
   if (!ingList) return;
   ingList.innerHTML = "";
 
+  const grouped = (recipe.ingredients || []).some(item => item?.type === "group");
+  if (grouped) {
+    const title = ingList.closest(".ingredients")?.querySelector(".section-title");
+    if (title) title.textContent = "Ingrediënten & mise-en-place";
+    const intro = document.createElement("p");
+    intro.textContent = "Zet alles vooraf klaar. De ingrediënten binnen elk kommetje mogen samen, tenzij anders vermeld.";
+    intro.style.margin = "0 0 16px";
+    intro.style.fontSize = "14px";
+    ingList.before(intro);
+  }
+
   (recipe.ingredients || []).forEach(item => {
+    if (item && item.type === "group") {
+      const li = document.createElement("li");
+      li.className = "ing-group";
+      li.textContent = item.label;
+      Object.assign(li.style, {
+        display: "block", fontFamily: "var(--font-ui)", fontSize: "13px",
+        fontWeight: "700", borderTop: "1px solid var(--hair)",
+        padding: "14px 0 5px", marginTop: "9px"
+      });
+      ingList.appendChild(li);
+      return;
+    }
     if (item && item.type === "divider") {
       const hr = document.createElement("hr");
       hr.className = "subdivider";
@@ -151,7 +174,11 @@ function renderRecipe(recipe) {
       lines.push(`${recipe.title} – ingrediënten (${servings} personen)`);
       lines.push("");
 
-      [...ingList.querySelectorAll("li[data-qty]")].forEach(li => {
+      [...ingList.querySelectorAll("li[data-qty], li.ing-group")].forEach(li => {
+        if (li.classList.contains("ing-group")) {
+          lines.push("", li.textContent.trim());
+          return;
+        }
         const qtyText = li.querySelector(".ing-qty")?.textContent?.trim() || "";
         const name = li.querySelector("span:last-child")?.textContent?.trim() || "";
         if (qtyText || name) lines.push(`- ${qtyText} ${name}`.trim());
