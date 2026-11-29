@@ -222,6 +222,7 @@ window.RECIPES = [
       }
     ],
     "steps": [
+      "Mise-en-place: rasp alle look (½ el + 3 teentjes) en gember (½ el + 10 g) voor dit recept in één keer. Verdeel elk ingrediënt meteen over marinade en saus. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
       "Dep de kip droog, snij in stukken van ongeveer 4 cm en meng met citroensap, zout, paprikapoeder en cayennepeper. Laat 20 min afgedekt marineren in de frigo. Giet eventueel overtollig vocht voorzichtig af, zonder de kip te spoelen.",
       "Verwarm de neutrale olie zachtjes, haal van het vuur en roer het paprikapoeder, komijnpoeder, korianderpoeder, kurkuma en cayennepeper voor de tweede marinade er 10–15 sec door. Laat afkoelen. Meng met de yoghurt, garam masala, gember en look.",
       "Masseer de tweede marinade in de kip en laat afgedekt in de frigo marineren: liefst 4 uur of een nacht, minstens 1 uur als het sneller moet.",
@@ -368,6 +369,7 @@ window.RECIPES = [
       }
     ],
     "steps": [
+      "Mise-en-place: rasp de 8 g gember voor de vulling alvast. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
       "Meng de bloem en het zout. Wrijf de 30 g ghee 3–4 min met de vingertoppen door de bloem tot het mengsel op vochtig zand lijkt. Knijp een handvol samen: het moet een brokje blijven.",
       "Voeg eerst 30 ml koud water toe, daarna telkens een theelepel tot het deeg samenhangt. Kneed maximaal 1–2 min: het moet stevig en niet kleverig zijn. Dek af en laat 40 min rusten op kamertemperatuur; 1–2 uur kan ook.",
       "Kook de geschilde aardappelen in gezouten water tot ze gaar zijn (ongeveer 15 min). Giet af en laat goed uitdampen.",
@@ -381,7 +383,114 @@ window.RECIPES = [
     ],
     "notes": "Voor 2 personen als voorgerecht (6 stuks). Niet te lang kneden, de vulling droog en grof houden en langzaam frituren op 150 °C: zo krijg je de brosse korst. Citroen vervangt het amchur; ajwain is weggelaten."
   },
-
+  {
+    "slug": "garlic-naan",
+    "kicker": "Brood",
+    "title": "Garlic butter naan",
+    "description": "Vier luchtige, zachte naans met grote luchtbellen, geblakerde plekjes, lookboter en verse koriander.",
+    "time": "2–2,5 uur incl. rijzen",
+    "prep": 150,
+    "servings": 2,
+    "level": "Gemiddeld",
+    "sfeer": [
+      "comfort",
+      "feest"
+    ],
+    "dieet": [
+      "vegetarisch"
+    ],
+    "ingredientsFilter": [
+      "bloem",
+      "gist",
+      "bakpoeder",
+      "suiker",
+      "yoghurt",
+      "melk",
+      "olie",
+      "boter",
+      "look",
+      "koriander"
+    ],
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20480%22%3E%3Crect%20width%3D%22640%22%20height%3D%22480%22%20fill%3D%22%23f3e5df%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23c78378%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22251%22%20rx%3D%22177%22%20ry%3D%2278%22%2F%3E%3Cpath%20d%3D%22M183%20245Q201%20207%20270%20175Q334%20141%20406%20157Q448%20172%20442%20203Q423%20245%20358%20276Q275%20313%20222%20293Q182%20281%20183%20245Z%22%20fill%3D%22%23f3e5df%22%2F%3E%3Cpath%20d%3D%22M220%20207Q238%20171%20307%20139Q365%20109%20428%20136Q466%20154%20449%20184Q423%20221%20357%20249Q291%20275%20246%20260Q216%20249%20220%20207Z%22%20fill%3D%22%23f3e5df%22%2F%3E%3Cellipse%20cx%3D%22303%22%20cy%3D%22177%22%20rx%3D%2216%22%20ry%3D%2210%22%2F%3E%3Cellipse%20cx%3D%22378%22%20cy%3D%22157%22%20rx%3D%2211%22%20ry%3D%228%22%2F%3E%3Cellipse%20cx%3D%22339%22%20cy%3D%22219%22%20rx%3D%2217%22%20ry%3D%2211%22%2F%3E%3Cpath%20d%3D%22M259%20222l7%20-6m135%20-31l8%20-5m-57%20-18l7%20-4m-33%2042l-6%207m-39%2034l9%201m111%2024l9%20-5%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22320%22%20y%3D%22395%22%20text-anchor%3D%22middle%22%20fill%3D%22%239b625a%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%3EGarlic%20butter%20naan%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "ingredients": [
+      {
+        "qty": 250,
+        "unit": "g",
+        "label": "tarwebloem (liefst T55 of broodbloem)"
+      },
+      {
+        "qty": 3.5,
+        "unit": "g",
+        "label": "droge gist"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "bakpoeder"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "suiker"
+      },
+      {
+        "qty": 4.5,
+        "unit": "g",
+        "label": "zout"
+      },
+      {
+        "qty": 75,
+        "unit": "g",
+        "label": "volle Griekse yoghurt"
+      },
+      {
+        "qty": 90,
+        "unit": "ml",
+        "label": "volle melk (90–100 ml, naar behoefte)"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "neutrale olie"
+      },
+      {
+        "type": "divider"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "label": "boter (lookboter)"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "teentjes look, fijn geraspt"
+      },
+      {
+        "qty": 2,
+        "unit": "el",
+        "label": "verse koriander, fijngehakt"
+      },
+      {
+        "qty": 1,
+        "unit": "snuif",
+        "label": "zout"
+      }
+    ],
+    "steps": [
+      "Mise-en-place: rasp de look voor de lookboter alvast en bewaar afgedekt in de frigo. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
+      "Verwarm de melk tot ongeveer 35 °C. Meng 90 ml melk met de suiker en droge gist en laat 5–10 min staan.",
+      "Meng bloem, bakpoeder en zout. Voeg yoghurt, olie en het melkmengsel toe. Kneed 8–10 min tot het deeg soepel, elastisch, zacht en licht kleverig is. Voeg indien nodig de resterende melk toe. Gebruik niet te snel extra bloem.",
+      "Vet een ruime kom licht in met olie en draai de deegbal erin om. Dek af met folie of een vochtige, goed uitgewrongen keukenhanddoek. Laat rijzen tot ongeveer verdubbeld: 90–120 min op kamertemperatuur of ongeveer 60–90 min in een oven die betrouwbaar 30–35 °C aanhoudt. Controleer bij een warme rijs na 45 min. Als je nog niet gaat bakken, zet het verdubbelde deeg afgedekt in de frigo.",
+      "Haal het deeg indien nodig uit de frigo, verdeel voorzichtig in 4 gelijke bolletjes zonder alle lucht eruit te drukken en laat afgedekt 20 min rusten op het aanrecht.",
+      "Smelt de boter met de apart gehouden geraspte look op laag vuur zonder te bruinen. Zet het vuur uit en voeg koriander en een snuif zout toe.",
+      "Rek elk bolletje met je vingers uit tot een langwerpige naan van 18–22 cm en 3–5 mm dik. Laat de randen iets dikker en druk de lucht niet weg. Gebruik enkel indien nodig een beetje bloem.",
+      "Verhit een gietijzeren of stalen pan 3–5 min op hoog vuur, zonder olie. Gebruik bij een antiaanbakpan middelhoog tot hoog vuur en voorkom oververhitting.",
+      "Bak elke naan 30–60 sec tot grote luchtbellen ontstaan en de onderkant donkerbruine plekjes krijgt. Druk de bellen niet plat. Draai om en bak nog 30–60 sec tot het deeg helemaal gaar is.",
+      "Bestrijk onmiddellijk royaal met de lookboter. Stapel onder een schone, droge keukenhanddoek om de naan warm en zacht te houden. Serveer vers bij butter chicken."
+    ],
+    "notes": "Voor 2 personen (4 naans). Een zacht deeg, voldoende rijs, voorzichtig uitrekken en een hete droge pan zijn de geheimen. Als het deeg zwart wordt zonder bellen, zet het vuur lager. Als de naan bleek en hard blijft, zet het vuur hoger. Voor extra smaak kan het deeg de avond voordien met 1–1,5 g droge gist afgedekt in de frigo rijzen."
+  },
   {
     slug: "komkommer-edamame",
     kicker: "Salade",
