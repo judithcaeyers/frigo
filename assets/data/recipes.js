@@ -42,9 +42,17 @@ window.RECIPES = [
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20480%22%3E%3Crect%20width%3D%22640%22%20height%3D%22480%22%20fill%3D%22%23f3e5df%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23c78378%22%20stroke-width%3D%222%22%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22210%22%20rx%3D%22151%22%20ry%3D%2289%22%2F%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22210%22%20rx%3D%22129%22%20ry%3D%2268%22%2F%3E%3Cpath%20d%3D%22M170%20212Q181%20322%20320%20322Q459%20322%20470%20212M210%20197Q250%20157%20290%20199T371%20198T431%20205%22%2F%3E%3Cpath%20d%3D%22M284%20226l19%20-17%2022%2017-20%2021zM351%20186l22%20-13%2021%2021-18%2017z%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22320%22%20y%3D%22395%22%20text-anchor%3D%22middle%22%20fill%3D%22%239b625a%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%3EButter%20chicken%3C%2Ftext%3E%3C%2Fsvg%3E",
     "ingredients": [
       {
+        "type": "group",
+        "label": "Apart — kip (in de frigo)"
+      },
+      {
         "qty": 400,
         "unit": "g",
         "label": "ontbeende kippendijen"
+      },
+      {
+        "type": "group",
+        "label": "Kommetje 1 — eerste marinade"
       },
       {
         "qty": 0.5,
@@ -67,7 +75,8 @@ window.RECIPES = [
         "label": "cayennepeper"
       },
       {
-        "type": "divider"
+        "type": "group",
+        "label": "Kommetje 2 — yoghurt, look, gember & garam masala"
       },
       {
         "qty": 75,
@@ -88,6 +97,10 @@ window.RECIPES = [
         "qty": 1,
         "unit": "tl",
         "label": "garam masala"
+      },
+      {
+        "type": "group",
+        "label": "Kommetje 3 — gemalen specerijen voor de kruidenolie"
       },
       {
         "qty": 0.5,
@@ -115,22 +128,17 @@ window.RECIPES = [
         "label": "cayennepeper"
       },
       {
+        "type": "group",
+        "label": "Apart — olie voor de kruidenolie"
+      },
+      {
         "qty": 0.5,
         "unit": "el",
         "label": "neutrale olie"
       },
       {
-        "type": "divider"
-      },
-      {
-        "qty": 400,
-        "unit": "g",
-        "label": "gepelde tomaten (saus)"
-      },
-      {
-        "qty": 20,
-        "unit": "g",
-        "label": "ongezouten cashewnoten"
+        "type": "group",
+        "label": "Apart — boter om de saus te starten"
       },
       {
         "qty": 20,
@@ -138,14 +146,8 @@ window.RECIPES = [
         "label": "ongezouten boter"
       },
       {
-        "qty": 3,
-        "unit": "st",
-        "label": "teentjes look, geraspt"
-      },
-      {
-        "qty": 10,
-        "unit": "g",
-        "label": "verse gember, geraspt"
+        "type": "group",
+        "label": "Kommetje 4 — hele specerijen voor de saus"
       },
       {
         "qty": 2,
@@ -168,6 +170,24 @@ window.RECIPES = [
         "label": "laurierblad"
       },
       {
+        "type": "group",
+        "label": "Kommetje 5 — geraspte look & gember voor de saus"
+      },
+      {
+        "qty": 3,
+        "unit": "st",
+        "label": "teentjes look, geraspt"
+      },
+      {
+        "qty": 10,
+        "unit": "g",
+        "label": "verse gember, geraspt"
+      },
+      {
+        "type": "group",
+        "label": "Kommetje 6 — gemalen specerijen voor de saus"
+      },
+      {
         "qty": 1,
         "unit": "tl",
         "label": "zoet paprikapoeder"
@@ -183,6 +203,20 @@ window.RECIPES = [
         "label": "kaneelpoeder"
       },
       {
+        "type": "group",
+        "label": "Kom 7 — tomaten, cashews, water & zout"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "label": "gepelde tomaten (saus)"
+      },
+      {
+        "qty": 20,
+        "unit": "g",
+        "label": "ongezouten cashewnoten"
+      },
+      {
         "qty": 50,
         "unit": "ml",
         "label": "water"
@@ -193,7 +227,8 @@ window.RECIPES = [
         "label": "zout"
       },
       {
-        "type": "divider"
+        "type": "group",
+        "label": "Kommetje 8 — romige afwerking (afgedekt in de frigo)"
       },
       {
         "qty": 30,
@@ -211,6 +246,10 @@ window.RECIPES = [
         "label": "garam masala"
       },
       {
+        "type": "group",
+        "label": "Apart — suiker & zout, pas toevoegen na proeven"
+      },
+      {
         "qty": 0.5,
         "unit": "tl",
         "label": "suiker (indien nodig, tot 1 tl)"
@@ -222,7 +261,7 @@ window.RECIPES = [
       }
     ],
     "steps": [
-      "Mise-en-place: rasp alle look (½ el + 3 teentjes) en gember (½ el + 10 g) voor dit recept in één keer. Verdeel elk ingrediënt meteen over marinade en saus. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
+      "Zet eerst de ingrediënten klaar volgens de genummerde kommetjes in de ingrediëntenlijst. Hou de apart vermelde ingrediënten gescheiden; gekoelde ingrediënten blijven afgedekt in de frigo. Mise-en-place: rasp alle look (½ el + 3 teentjes) en gember (½ el + 10 g) voor dit recept in één keer. Verdeel elk ingrediënt meteen over marinade en saus. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
       "Dep de kip droog, snij in stukken van ongeveer 4 cm en meng met citroensap, zout, paprikapoeder en cayennepeper. Laat 20 min afgedekt marineren in de frigo. Giet eventueel overtollig vocht voorzichtig af, zonder de kip te spoelen.",
       "Verwarm de neutrale olie zachtjes, haal van het vuur en roer het paprikapoeder, komijnpoeder, korianderpoeder, kurkuma en cayennepeper voor de tweede marinade er 10–15 sec door. Laat afkoelen. Meng met de yoghurt, garam masala, gember en look.",
       "Masseer de tweede marinade in de kip en laat afgedekt in de frigo marineren: liefst 4 uur of een nacht, minstens 1 uur als het sneller moet.",
@@ -270,14 +309,13 @@ window.RECIPES = [
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20480%22%3E%3Crect%20width%3D%22640%22%20height%3D%22480%22%20fill%3D%22%23f3e5df%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23c78378%22%20stroke-width%3D%222%22%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22269%22%20rx%3D%22168%22%20ry%3D%2258%22%2F%3E%3Cpath%20d%3D%22M180%20268l67-137%2079%20137zM305%20268l65-119%2087%20119zM247%20131l12%20107%2067%2030M370%20149l18%2089%2069%2030%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22320%22%20y%3D%22395%22%20text-anchor%3D%22middle%22%20fill%3D%22%239b625a%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%3EPunjabi%20samosa%E2%80%99s%3C%2Ftext%3E%3C%2Fsvg%3E",
     "ingredients": [
       {
+        "type": "group",
+        "label": "Kom 1 — bloem & zout voor het deeg"
+      },
+      {
         "qty": 125,
         "unit": "g",
         "label": "tarwebloem (deeg)"
-      },
-      {
-        "qty": 30,
-        "unit": "g",
-        "label": "ghee"
       },
       {
         "qty": 0.25,
@@ -285,12 +323,26 @@ window.RECIPES = [
         "label": "zout"
       },
       {
+        "type": "group",
+        "label": "Apart — ghee voor het deeg"
+      },
+      {
+        "qty": 30,
+        "unit": "g",
+        "label": "ghee"
+      },
+      {
+        "type": "group",
+        "label": "Apart — koud water, geleidelijk toevoegen"
+      },
+      {
         "qty": 40,
         "unit": "ml",
         "label": "koud water (38–45 ml, naar behoefte)"
       },
       {
-        "type": "divider"
+        "type": "group",
+        "label": "Apart — aardappelen om te koken"
       },
       {
         "qty": 250,
@@ -298,19 +350,17 @@ window.RECIPES = [
         "label": "kruimige aardappelen, geschild"
       },
       {
-        "qty": 50,
-        "unit": "g",
-        "label": "diepvrieserwtjes"
+        "type": "group",
+        "label": "Apart — ghee voor de vulling"
       },
       {
-        "qty": 8,
-        "unit": "g",
-        "label": "verse gember, geraspt"
+        "qty": 1,
+        "unit": "el",
+        "label": "ghee"
       },
       {
-        "qty": 0.5,
-        "unit": "st",
-        "label": "groene chilipeper, fijngesneden"
+        "type": "group",
+        "label": "Kommetje 2 — hele specerijen om te roosteren"
       },
       {
         "qty": 0.5,
@@ -328,6 +378,33 @@ window.RECIPES = [
         "label": "venkelzaad"
       },
       {
+        "type": "group",
+        "label": "Kommetje 3 — gember & groene chili"
+      },
+      {
+        "qty": 8,
+        "unit": "g",
+        "label": "verse gember, geraspt"
+      },
+      {
+        "qty": 0.5,
+        "unit": "st",
+        "label": "groene chilipeper, fijngesneden"
+      },
+      {
+        "type": "group",
+        "label": "Kommetje 4 — erwtjes"
+      },
+      {
+        "qty": 50,
+        "unit": "g",
+        "label": "diepvrieserwtjes"
+      },
+      {
+        "type": "group",
+        "label": "Kommetje 5 — gemalen specerijen"
+      },
+      {
         "qty": 0.5,
         "unit": "tl",
         "label": "garam masala"
@@ -343,6 +420,10 @@ window.RECIPES = [
         "label": "cayennepeper"
       },
       {
+        "type": "group",
+        "label": "Kommetje 6 — citroensap, koriander & zout voor de afwerking"
+      },
+      {
         "qty": 1,
         "unit": "tl",
         "label": "citroensap"
@@ -353,14 +434,13 @@ window.RECIPES = [
         "label": "verse koriander, fijngehakt"
       },
       {
-        "qty": 1,
-        "unit": "el",
-        "label": "ghee"
-      },
-      {
         "qty": null,
         "unit": "",
         "label": "zout naar smaak"
+      },
+      {
+        "type": "group",
+        "label": "Apart — frituurolie"
       },
       {
         "qty": null,
@@ -369,7 +449,7 @@ window.RECIPES = [
       }
     ],
     "steps": [
-      "Mise-en-place: rasp de 8 g gember voor de vulling alvast. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
+      "Zet eerst de ingrediënten klaar volgens de genummerde kommetjes in de ingrediëntenlijst. Hou de apart vermelde ingrediënten gescheiden; gekoelde ingrediënten blijven afgedekt in de frigo. Mise-en-place: rasp de 8 g gember voor de vulling alvast. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
       "Meng de bloem en het zout. Wrijf de 30 g ghee 3–4 min met de vingertoppen door de bloem tot het mengsel op vochtig zand lijkt. Knijp een handvol samen: het moet een brokje blijven.",
       "Voeg eerst 30 ml koud water toe, daarna telkens een theelepel tot het deeg samenhangt. Kneed maximaal 1–2 min: het moet stevig en niet kleverig zijn. Dek af en laat 40 min rusten op kamertemperatuur; 1–2 uur kan ook.",
       "Kook de geschilde aardappelen in gezouten water tot ze gaar zijn (ongeveer 15 min). Giet af en laat goed uitdampen.",
@@ -414,14 +494,13 @@ window.RECIPES = [
     "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20480%22%3E%3Crect%20width%3D%22640%22%20height%3D%22480%22%20fill%3D%22%23f3e5df%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23c78378%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%22320%22%20cy%3D%22251%22%20rx%3D%22177%22%20ry%3D%2278%22%2F%3E%3Cpath%20d%3D%22M183%20245Q201%20207%20270%20175Q334%20141%20406%20157Q448%20172%20442%20203Q423%20245%20358%20276Q275%20313%20222%20293Q182%20281%20183%20245Z%22%20fill%3D%22%23f3e5df%22%2F%3E%3Cpath%20d%3D%22M220%20207Q238%20171%20307%20139Q365%20109%20428%20136Q466%20154%20449%20184Q423%20221%20357%20249Q291%20275%20246%20260Q216%20249%20220%20207Z%22%20fill%3D%22%23f3e5df%22%2F%3E%3Cellipse%20cx%3D%22303%22%20cy%3D%22177%22%20rx%3D%2216%22%20ry%3D%2210%22%2F%3E%3Cellipse%20cx%3D%22378%22%20cy%3D%22157%22%20rx%3D%2211%22%20ry%3D%228%22%2F%3E%3Cellipse%20cx%3D%22339%22%20cy%3D%22219%22%20rx%3D%2217%22%20ry%3D%2211%22%2F%3E%3Cpath%20d%3D%22M259%20222l7%20-6m135%20-31l8%20-5m-57%20-18l7%20-4m-33%2042l-6%207m-39%2034l9%201m111%2024l9%20-5%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22320%22%20y%3D%22395%22%20text-anchor%3D%22middle%22%20fill%3D%22%239b625a%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2224%22%3EGarlic%20butter%20naan%3C%2Ftext%3E%3C%2Fsvg%3E",
     "ingredients": [
       {
+        "type": "group",
+        "label": "Kom 1 — bloem, bakpoeder & zout"
+      },
+      {
         "qty": 250,
         "unit": "g",
         "label": "tarwebloem (liefst T55 of broodbloem)"
-      },
-      {
-        "qty": 3.5,
-        "unit": "g",
-        "label": "droge gist"
       },
       {
         "qty": 0.5,
@@ -429,19 +508,27 @@ window.RECIPES = [
         "label": "bakpoeder"
       },
       {
-        "qty": 1,
-        "unit": "tl",
-        "label": "suiker"
-      },
-      {
         "qty": 4.5,
         "unit": "g",
         "label": "zout"
       },
       {
-        "qty": 75,
+        "type": "group",
+        "label": "Kommetje 2 — gist & suiker (droog klaarzetten)"
+      },
+      {
+        "qty": 3.5,
         "unit": "g",
-        "label": "volle Griekse yoghurt"
+        "label": "droge gist"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "suiker"
+      },
+      {
+        "type": "group",
+        "label": "Apart — melk (pas opwarmen vlak voor het mengen)"
       },
       {
         "qty": 90,
@@ -449,12 +536,22 @@ window.RECIPES = [
         "label": "volle melk (90–100 ml, naar behoefte)"
       },
       {
+        "type": "group",
+        "label": "Kommetje 3 — yoghurt & olie"
+      },
+      {
+        "qty": 75,
+        "unit": "g",
+        "label": "volle Griekse yoghurt"
+      },
+      {
         "qty": 1,
         "unit": "el",
         "label": "neutrale olie"
       },
       {
-        "type": "divider"
+        "type": "group",
+        "label": "Kommetje 4 — boter & geraspte look (afgedekt in de frigo)"
       },
       {
         "qty": 40,
@@ -465,6 +562,10 @@ window.RECIPES = [
         "qty": 2,
         "unit": "st",
         "label": "teentjes look, fijn geraspt"
+      },
+      {
+        "type": "group",
+        "label": "Kommetje 5 — verse koriander & zout voor de lookboter"
       },
       {
         "qty": 2,
@@ -478,7 +579,7 @@ window.RECIPES = [
       }
     ],
     "steps": [
-      "Mise-en-place: rasp de look voor de lookboter alvast en bewaar afgedekt in de frigo. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
+      "Zet eerst de ingrediënten klaar volgens de genummerde kommetjes in de ingrediëntenlijst. Hou de apart vermelde ingrediënten gescheiden; gekoelde ingrediënten blijven afgedekt in de frigo. Mise-en-place: rasp de look voor de lookboter alvast en bewaar afgedekt in de frigo. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
       "Verwarm de melk tot ongeveer 35 °C. Meng 90 ml melk met de suiker en droge gist en laat 5–10 min staan.",
       "Meng bloem, bakpoeder en zout. Voeg yoghurt, olie en het melkmengsel toe. Kneed 8–10 min tot het deeg soepel, elastisch, zacht en licht kleverig is. Voeg indien nodig de resterende melk toe. Gebruik niet te snel extra bloem.",
       "Vet een ruime kom licht in met olie en draai de deegbal erin om. Dek af met folie of een vochtige, goed uitgewrongen keukenhanddoek. Laat rijzen tot ongeveer verdubbeld: 90–120 min op kamertemperatuur of ongeveer 60–90 min in een oven die betrouwbaar 30–35 °C aanhoudt. Controleer bij een warme rijs na 45 min. Als je nog niet gaat bakken, zet het verdubbelde deeg afgedekt in de frigo.",
