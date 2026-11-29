@@ -83,6 +83,38 @@ function renderRecipe(recipe) {
     ingList.before(intro);
   }
 
+  const checkToolbar = document.createElement("div");
+  checkToolbar.className = "ing-check-toolbar";
+  Object.assign(checkToolbar.style, {
+    display: "flex", justifyContent: "space-between", alignItems: "center",
+    gap: "8px", margin: "8px 0 12px", fontSize: "13px"
+  });
+  const checkProgress = document.createElement("span");
+  checkProgress.setAttribute("aria-live", "polite");
+  const resetChecks = document.createElement("button");
+  resetChecks.type = "button";
+  resetChecks.textContent = "Opnieuw";
+  Object.assign(resetChecks.style, {
+    font: "inherit", background: "transparent", color: "inherit",
+    border: "1px solid var(--hair)", padding: "5px 9px", cursor: "pointer"
+  });
+  checkToolbar.append(checkProgress, resetChecks);
+  ingList.before(checkToolbar);
+
+  function updateChecklist() {
+    const boxes = [...ingList.querySelectorAll('input[type="checkbox"]')];
+    checkProgress.textContent = boxes.filter(box => box.checked).length + " van " + boxes.length + " klaargezet";
+    resetChecks.disabled = !boxes.some(box => box.checked);
+  }
+  resetChecks.addEventListener("click", () => {
+    ingList.querySelectorAll('input[type="checkbox"]').forEach(box => {
+      box.checked = false;
+      box.closest("label").style.textDecoration = "";
+      box.closest("label").style.opacity = "1";
+    });
+    updateChecklist();
+  });
+
   (recipe.ingredients || []).forEach(item => {
     if (item && item.type === "group") {
       const li = document.createElement("li");
@@ -112,12 +144,31 @@ function renderRecipe(recipe) {
     qtySpan.textContent = formatQty(item?.qty, item?.unit);
 
     const labelSpan = document.createElement("span");
+    labelSpan.className = "ing-name";
     labelSpan.textContent = item?.label ?? "";
 
-    li.appendChild(qtySpan);
-    li.appendChild(labelSpan);
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.className = "ing-check";
+    Object.assign(checkbox.style, { width: "18px", height: "18px", margin: "3px 0 0", accentColor: "var(--ink)", cursor: "pointer" });
+
+    const row = document.createElement("label");
+    Object.assign(row.style, {
+      display: "grid", gridTemplateColumns: "20px minmax(55px, auto) minmax(0, 1fr)",
+      gap: "8px", alignItems: "start", cursor: "pointer",
+      margin: "0", font: "inherit", color: "inherit"
+    });
+    li.style.display = "block";
+    row.append(checkbox, qtySpan, labelSpan);
+    checkbox.addEventListener("change", () => {
+      row.style.textDecoration = checkbox.checked ? "line-through" : "";
+      row.style.opacity = checkbox.checked ? "0.55" : "1";
+      updateChecklist();
+    });
+    li.appendChild(row);
     ingList.appendChild(li);
   });
+  updateChecklist();
 
   // Steps build
   const stepList = document.getElementById("step-list");
@@ -180,7 +231,7 @@ function renderRecipe(recipe) {
           return;
         }
         const qtyText = li.querySelector(".ing-qty")?.textContent?.trim() || "";
-        const name = li.querySelector("span:last-child")?.textContent?.trim() || "";
+        const name = li.querySelector(".ing-name")?.textContent?.trim() || "";
         if (qtyText || name) lines.push(`- ${qtyText} ${name}`.trim());
       });
 
@@ -257,7 +308,7 @@ function renderMoreRecipes(currentRecipe) {
     a.href = `recept.html?slug=${r.slug}`;
 
     const img = document.createElement("img");
-    img.src = `../${r.image}`;
+    img.src = /^(data:|https?:)/i.test(r.image || "") ? r.image : `../${r.image}`;
     img.alt = r.title;
 
     const title = document.createElement("div");
